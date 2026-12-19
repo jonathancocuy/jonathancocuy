@@ -4,11 +4,11 @@ Full-Stack Developer based in Bogotá, Colombia. I build web and mobile products
 
 ## What I work with
 
-**Languages:** TypeScript, JavaScript, SQL
-**Frontend:** React, Next.js, Tailwind CSS, Redux Toolkit
-**Mobile:** React Native, Expo
-**Backend:** Supabase (Postgres, Auth, RLS, Edge Functions)
-**Tools:** Git, Vercel, Figma, Zod, AI-assisted development
+- **Languages:** TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Redux Toolkit
+- **Mobile:** React Native, Expo
+- **Backend:** Supabase (Postgres, Auth, RLS, Edge Functions)
+- **Tools:** Git, Vercel, Figma, Zod, AI-assisted development
 
 ## Things I've built
 
